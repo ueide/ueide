@@ -32,6 +32,18 @@ A selection of my last projects.
 <table>
   <tr>
     <td width="50%">
+      <h3 align="center">DJ Application</h3>
+      <p align="center">
+        <img src="https://github.com/ueide/DJ-Application/blob/main/assets/DJ_App_Demo.png" alt="Snooker-Game" width="85%" />
+      </p>
+      <p>A cross-platform desktop audio-mixing application designed for low-latency audio processing and custom vector graphics rendering.</p>
+      <p align="center">
+        <a href="https://ueide.github.io/DJ-Application/"> | Live Demo |</a>
+        &nbsp;&nbsp;&nbsp;&nbsp;
+        <a href="https://github.com/ueide/DJ-Application">| Code |</a> 
+      </p>
+    </td>
+    <td width="50%">
       <h3 align="center">Snooker Game</h3>
       <p align="center">
         <img src="https://github.com/ueide/Snooker-Game/blob/main/assets/snooker-cover.png" alt="Snooker-Game" width="85%" />
@@ -43,6 +55,8 @@ A selection of my last projects.
         <a href="https://github.com/ueide/Snooker-Game">| Code |</a> 
       </p>
     </td>
+  </tr>
+  <tr>
     <td width="50%">
       <h3 align="center">2D Platform Game</h3>
       <p align="center">
@@ -53,20 +67,6 @@ A selection of my last projects.
         <a href="https://game-ninjarun.vercel.app">| Live Demo |</a>
         &nbsp;&nbsp;&nbsp;&nbsp;
         <a href="https://github.com/ueide/Game_NinjaR">| Code |</a>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3 align="center">Educational Learning Hub</h3>
-      <p align="center">
-        <img src="https://github.com/ueide/Learning-Hub/blob/main/public/images/E-learn-cover.png" alt="A webpage showcasing the history of the internet in the Netherlands." width="85%"/>
-      </p>
-      <p>Mobile-first navigation logic with an accessible UI, ensuring a seamless and high-performance cross-device user experience.</p>
-      <p align="center"> 
-        <a href="https://learning-hub-xvqe.onrender.com">| Live Demo |</a>
-        &nbsp;&nbsp;&nbsp;&nbsp;
-        <a href="https://github.com/ueide/Learning-Hub">| Code |</a>
       </p>
     </td>
     <td width="50%">
