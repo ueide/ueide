@@ -36,7 +36,7 @@ A selection of my last projects.
       <p align="center">
         <img src="https://github.com/ueide/DJ-Application/blob/main/assets/DJ_App_Demo.png" alt="Snooker-Game" width="85%" />
       </p>
-      <p>A cross-platform desktop audio-mixing application designed for low-latency audio processing and custom vector graphics rendering.</p>
+      <p>A cross-platform desktop audio-mixing application designed for low-latency audio processing and vector graphics rendering.</p>
       <p align="center">
         <a href="https://ueide.github.io/DJ-Application/"> | Live Demo |</a>
         &nbsp;&nbsp;&nbsp;&nbsp;
