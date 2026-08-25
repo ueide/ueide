@@ -1,7 +1,7 @@
 ## Hi there👋 
-### UX/UI Designer & Software Engineer
+### Software Engineer
 
-I bridge the gap between complex technical logic and intuitive user experiences. With 5 years of experience in UX/UI Design and a strong foundation in Software Engineering, I build products that are as robust under the hood as they are beautiful on the surface.
+I bridge complex technical logic and intuitive user experiences. With 5 years of experience in UX/UI Design and a strong foundation in Software Engineering, I build products that are as robust under the hood as they are beautiful on the surface.
 
 *"I don't just write code; I design how the world interacts with it."*
 
