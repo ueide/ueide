@@ -1,13 +1,8 @@
 ## Hi there👋 
-### Software Engineer
+### Front-End Developer | Software Engineer
 
-I bridge complex technical logic and intuitive user experiences. With 5 years of experience in UX/UI Design and a strong foundation in Software Engineering, I build products that are as robust under the hood as they are beautiful on the surface.
-
+Front-End Engineer dedicated to creating high-performance, accessible, and scalable web applications. Specialised in converting complex software architectures into fluid, intuitive user interfaces while upholding strict visual performance and inclusive design standards.
 *"I don't just write code; I design how the world interacts with it."*
-
-
-- 🎨 **Design Thinking:** User research, wireframing, and interactive prototyping.
-- 💻 **Engineering:** C++, Node.js, and high-performance creative coding (p5.js).
 
 <br>
 
