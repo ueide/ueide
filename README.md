@@ -39,15 +39,15 @@ A selection of my last projects.
       </p>
     </td>
     <td width="50%">
-      <h3 align="center">Snooker Game</h3>
+      <h3 align="center">Data Representation</h3>
       <p align="center">
-        <img src="https://github.com/ueide/Snooker-Game/blob/main/assets/snooker-cover.png" alt="Snooker-Game" width="85%" />
+        <img src="https://github.com/ueide/Chart_Dashboard/blob/main/assets/Dashboard-cover.png" alt="A Dashboard menu displaying a short version of some charts" width="85%"/>
       </p>
-      <p>A high-calibre snooker game that incorporates realistic physics, visual effects, ball trajectories, and a versus computer mode.</p>
-      <p align="center">
-        <a href="https://snooker-game-sigma.vercel.app"> | Live Demo |</a>
+      <p>A data architecture designed to convert complex datasets into clear, high-contrast visual patterns that are easy to interpret.</p>
+      <p align="center"> 
+        <a href="https://chart-dashboardvis.vercel.app">| Live Demo |</a>
         &nbsp;&nbsp;&nbsp;&nbsp;
-        <a href="https://github.com/ueide/Snooker-Game">| Code |</a> 
+        <a href="https://github.com/ueide/Chart_Dashboard">| Code |</a>
       </p>
     </td>
   </tr>
@@ -65,15 +65,15 @@ A selection of my last projects.
       </p>
     </td>
     <td width="50%">
-      <h3 align="center">Data Representation</h3>
+      <h3 align="center">Snooker Game</h3>
       <p align="center">
-        <img src="https://github.com/ueide/Chart_Dashboard/blob/main/assets/Dashboard-cover.png" alt="A Dashboard menu displaying a short version of some charts" width="85%"/>
+        <img src="https://github.com/ueide/Snooker-Game/blob/main/assets/snooker-cover.png" alt="Snooker-Game" width="85%" />
       </p>
-      <p>A data architecture designed to convert complex datasets into clear, high-contrast visual patterns that are easy to interpret.</p>
-      <p align="center"> 
-        <a href="https://chart-dashboardvis.vercel.app">| Live Demo |</a>
+      <p>A high-calibre snooker game that incorporates realistic physics, visual effects, ball trajectories, and a versus computer mode.</p>
+      <p align="center">
+        <a href="https://snooker-game-sigma.vercel.app"> | Live Demo |</a>
         &nbsp;&nbsp;&nbsp;&nbsp;
-        <a href="https://github.com/ueide/Chart_Dashboard">| Code |</a>
+        <a href="https://github.com/ueide/Snooker-Game">| Code |</a> 
       </p>
     </td>
   </tr>
