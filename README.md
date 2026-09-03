@@ -1,7 +1,7 @@
 ## Hi there👋 
-### Front-End Developer | Software Engineer
+### Frontend Developer | Software Engineer
 
-Front-End Engineer dedicated to creating high-performance, accessible, and scalable web applications. Specialised in converting complex software architectures into fluid, intuitive user interfaces while upholding strict visual performance and inclusive design standards.
+Frontend Engineer dedicated to creating high-performance, accessible, and scalable web applications. Specialised in converting complex software architectures into fluid, intuitive user interfaces while upholding strict visual performance and inclusive design standards.
 *"I don't just write code; I design how the world interacts with it."*
 
 <br>
