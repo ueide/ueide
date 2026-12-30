@@ -14,8 +14,8 @@ Here's a quick peek at the languages, frameworks, and tools I am comfortable wit
 </p>
 
 <p align="left">
-  <a href="https://skillicons.dev">
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=js,html,css,p5js,nodejs,express,cpp,mysql,sqlite,npm,pnpm,webflow,figma,github,vscode,vercel&perline=8" /> 
+  <a href="https://go-skill-icons.netlify.app">
+    <img src="https://netlify.app" />
   </a>
 </p>
 
