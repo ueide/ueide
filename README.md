@@ -14,8 +14,8 @@ Here's a quick peek at the languages, frameworks, and tools I am comfortable wit
 </p>
 
 <p align="left">
-  <a href="https://go-skill-icons.netlify.app">
-    <img src="https://netlify.app" />
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev" />
   </a>
 </p>
 
