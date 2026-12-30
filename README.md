@@ -1,13 +1,11 @@
 ## Hi there👋 
 ### Frontend Developer | Software Engineer
 
-Frontend Engineer dedicated to creating high-performance, accessible, and scalable web applications. Specialised in converting complex software architectures into fluid, intuitive user interfaces while upholding strict visual performance and inclusive design standards.
-*"I don't just write code; I design how the world interacts with it."*
-
+Frontend & Software Developer. I build web software with a focus on clean architecture, fast execution, and interfaces that feel effortless.
 <br>
 
 ## Tech Stack 🧩
-Here's a quick peek at the languages, frameworks, and tools I am comfortable with for creating modern, responsive applications that really connect with users!
+Languages, frameworks, and tools I use to craft interfaces and build web software:
 
 <p align="left">
   <img src="https://github-readme-stats-ueide.vercel.app/api/top-langs?username=ueide&layout=compact&theme=dark&bg_color=00000000&show_icons=true&border_color=00000000" width="440" height="212" />
